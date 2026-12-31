@@ -48,7 +48,7 @@
       padding: 0;
       width: 100%;
       height: 100%;
-      background: #07080b;
+      background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
       overflow: hidden;
@@ -61,22 +61,25 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      background: var(--bg);
     }
 
     .app {
       position: relative;
       width: 100%;
       height: 100%;
-      max-width: 430px;
-      max-height: 900px;
-      background: radial-gradient(120% 80% at 50% 22%, #171a24 0%, var(--bg) 62%);
+      background: radial-gradient(120% 75% at 50% 34%, #171a24 0%, var(--bg) 68%);
       display: flex;
       flex-direction: column;
       overflow: hidden;
     }
 
     @media (min-width: 480px) {
+      html, body, .viewport {
+        background: #07080b;
+      }
       .app {
+        max-width: 430px;
         height: min(860px, 94vh);
         border-radius: 42px;
         box-shadow:
@@ -91,7 +94,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: calc(var(--safe-top) + 12px) 20px 8px;
+      padding: calc(var(--safe-top) + 16px) 20px 8px;
       z-index: 5;
       flex-shrink: 0;
     }
