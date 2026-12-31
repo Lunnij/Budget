@@ -1,4 +1,4 @@
-const CACHE = "safe-orb-v10";
+const CACHE = "safe-orb-v11";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon.svg", "./icon-180.png"];
 
 self.addEventListener("install", e => {
